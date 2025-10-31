@@ -1,0 +1,96 @@
+From 1faa2dcd0bdeda9ae463de92e083ab306784dd48 Mon Sep 17 00:00:00 2001
+From: Daan de Graaf <daandegraaf9@gmail.com>
+Date: Fri, 31 Oct 2025 09:29:39 +0100
+Subject: [PATCH] Use BIGINT.
+
+---
+ .../atlarge/graphalytics/umbra/UmbraLoadComputation.java    | 6 +++---
+ .../umbra/algorithms/bfs/BreadthFirstSearchComputation.java | 6 +++---
+ .../algorithms/cdlp/CommunityDetectionLPComputation.java    | 2 +-
+ .../umbra/algorithms/pr/PageRankComputation.java            | 2 +-
+ .../wcc/WeaklyConnectedComponentsComputation.java           | 2 +-
+ 5 files changed, 9 insertions(+), 9 deletions(-)
+
+diff --git a/src/main/java/science/atlarge/graphalytics/umbra/UmbraLoadComputation.java b/src/main/java/science/atlarge/graphalytics/umbra/UmbraLoadComputation.java
+index 3c19843..658809d 100644
+--- a/src/main/java/science/atlarge/graphalytics/umbra/UmbraLoadComputation.java
++++ b/src/main/java/science/atlarge/graphalytics/umbra/UmbraLoadComputation.java
+@@ -28,8 +28,8 @@ public class UmbraLoadComputation {
+             weightAttributeWithType = ", weight FLOAT";
+         }
+ 
+-        statement.executeUpdate(String.format("CREATE TABLE v (id INTEGER)"));
+-        statement.executeUpdate(String.format("CREATE TABLE e (source INTEGER, target INTEGER%s)", weightAttributeWithType));
++        statement.executeUpdate(String.format("CREATE TABLE v (id BIGINT)"));
++        statement.executeUpdate(String.format("CREATE TABLE e (source BIGINT, target BIGINT%s)", weightAttributeWithType));
+ 
+         String loaderConfiguration = "(DELIMITER ' ', FORMAT csv)";
+         String dataDirectoryPath = "/input-data/";
+@@ -50,7 +50,7 @@ public class UmbraLoadComputation {
+         // create undirected table 'u'
+         // note that for undirected graphs, table 'e' only stores the edges one way
+         if (directed) {
+-            statement.executeUpdate("CREATE TABLE u (source INTEGER, target INTEGER)");
++            statement.executeUpdate("CREATE TABLE u (source BIGINT, target BIGINT)");
+             statement.executeUpdate("INSERT INTO u SELECT target, source FROM e");
+             statement.executeUpdate("INSERT INTO u SELECT source, target FROM e");
+         } else {
+diff --git a/src/main/java/science/atlarge/graphalytics/umbra/algorithms/bfs/BreadthFirstSearchComputation.java b/src/main/java/science/atlarge/graphalytics/umbra/algorithms/bfs/BreadthFirstSearchComputation.java
+index b910eda..4d06a65 100644
+--- a/src/main/java/science/atlarge/graphalytics/umbra/algorithms/bfs/BreadthFirstSearchComputation.java
++++ b/src/main/java/science/atlarge/graphalytics/umbra/algorithms/bfs/BreadthFirstSearchComputation.java
+@@ -28,9 +28,9 @@ public class BreadthFirstSearchComputation extends UmbraComputation {
+ 
+         LOG.info(String.format("Processing starts at: %d", System.currentTimeMillis()));
+ 
+-        statement.executeUpdate("CREATE TABLE frontier(id INTEGER)");
+-        statement.executeUpdate("CREATE TABLE next(id INTEGER)");
+-        statement.executeUpdate("CREATE TABLE seen(id INTEGER, level INTEGER)");
++        statement.executeUpdate("CREATE TABLE frontier(id BIGINT)");
++        statement.executeUpdate("CREATE TABLE next(id BIGINT)");
++        statement.executeUpdate("CREATE TABLE seen(id BIGINT, level BIGINT)");
+ 
+         int level = 0;
+         statement.executeUpdate(String.format("INSERT INTO next VALUES (%d)", sourceVertex));
+diff --git a/src/main/java/science/atlarge/graphalytics/umbra/algorithms/cdlp/CommunityDetectionLPComputation.java b/src/main/java/science/atlarge/graphalytics/umbra/algorithms/cdlp/CommunityDetectionLPComputation.java
+index 3bf61e5..db5f834 100644
+--- a/src/main/java/science/atlarge/graphalytics/umbra/algorithms/cdlp/CommunityDetectionLPComputation.java
++++ b/src/main/java/science/atlarge/graphalytics/umbra/algorithms/cdlp/CommunityDetectionLPComputation.java
+@@ -27,7 +27,7 @@ public class CommunityDetectionLPComputation extends UmbraComputation {
+         LOG.info(String.format("Processing starts at: %d", System.currentTimeMillis()));
+ 
+         for (int i = 0; i <= numIterations; i++) {
+-            statement.executeUpdate(String.format("CREATE TABLE cdlp%d (id INTEGER, label INTEGER)", i));
++            statement.executeUpdate(String.format("CREATE TABLE cdlp%d (id BIGINT, label BIGINT)", i));
+         }
+ 
+         statement.executeUpdate("INSERT INTO cdlp0\n" +
+diff --git a/src/main/java/science/atlarge/graphalytics/umbra/algorithms/pr/PageRankComputation.java b/src/main/java/science/atlarge/graphalytics/umbra/algorithms/pr/PageRankComputation.java
+index 686c19e..47b5520 100644
+--- a/src/main/java/science/atlarge/graphalytics/umbra/algorithms/pr/PageRankComputation.java
++++ b/src/main/java/science/atlarge/graphalytics/umbra/algorithms/pr/PageRankComputation.java
+@@ -30,7 +30,7 @@ public class PageRankComputation extends UmbraComputation {
+ 
+         for (int i = 0; i <= maxIterations; i++) {
+             statement.executeUpdate(String.format("DROP TABLE IF EXISTS pr%d", i));
+-            statement.executeUpdate(String.format("CREATE TABLE pr%d (id INTEGER, value FLOAT)", i));
++            statement.executeUpdate(String.format("CREATE TABLE pr%d (id BIGINT, value DOUBLE PRECISION)", i));
+         }
+ 
+         ResultSet resultSet = statement.executeQuery("SELECT count(*) AS n FROM v");
+diff --git a/src/main/java/science/atlarge/graphalytics/umbra/algorithms/wcc/WeaklyConnectedComponentsComputation.java b/src/main/java/science/atlarge/graphalytics/umbra/algorithms/wcc/WeaklyConnectedComponentsComputation.java
+index 7442306..9d0b3a9 100644
+--- a/src/main/java/science/atlarge/graphalytics/umbra/algorithms/wcc/WeaklyConnectedComponentsComputation.java
++++ b/src/main/java/science/atlarge/graphalytics/umbra/algorithms/wcc/WeaklyConnectedComponentsComputation.java
+@@ -21,7 +21,7 @@ public class WeaklyConnectedComponentsComputation extends UmbraComputation {
+     public void compute() throws SQLException {
+         LOG.info(String.format("Processing starts at: %d", System.currentTimeMillis()));
+ 
+-        statement.executeUpdate("CREATE TABLE wcc(id INTEGER, component INTEGER)");
++        statement.executeUpdate("CREATE TABLE wcc(id BIGINT, component BIGINT)");
+         statement.executeUpdate("INSERT INTO wcc\n" +
+                 "WITH RECURSIVE paths(startVertex, endVertex, path) AS (\n" +
+                 "   SELECT -- define the path as the first e of the traversal\n" +
+-- 
+2.43.0
+

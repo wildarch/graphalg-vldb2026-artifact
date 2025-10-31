@@ -1,0 +1,41 @@
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    bar width=8pt,
+    height=6cm,
+    enlargelimits=0.15,
+    legend style={at={(0.5,-0.15)},
+        anchor=north,legend columns=-1},
+    ylabel={Lines of code},
+    symbolic x coords={BFS,CDLP,PR,SSSP,WCC},
+    xtick=data,
+    nodes near coords,
+    nodes near coords align={vertical},
+    nodes near coords style={font=\tiny},
+]
+\addplot[fill=red] coordinates {
+    (BFS,16)
+    (CDLP,24)
+    (PR,22)
+    (SSSP,8)
+    (WCC,13)
+};
+\addlegendentry{GraphAlg}
+\addplot[fill=yellow] coordinates {
+    (BFS,38)
+    (CDLP,24)
+    (PR,47)
+    (SSSP,45)
+    (WCC,30)
+};
+\addlegendentry{SQL/Python}
+\addplot[fill=blue] coordinates {
+    (BFS,72)
+    (CDLP,90)
+    (PR,103)
+    (SSSP,76)
+    (WCC,68)
+};
+\addlegendentry{Pregel/Java}
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,2238 @@
+{
+  "id": "b800203",
+  "specification": "1.0.0",
+  "description": "",
+  "system": {
+    "platform": {
+      "name": "DuckDB",
+      "acronym": "duckdb",
+      "version": "1.0",
+      "link": "https://git.avantgraph.io/ag/ldbc-graphalytics-platforms-duckdb"
+    },
+    "environment": {
+      "name": "",
+      "acronym": "",
+      "version": "",
+      "link": "",
+      "machines": [
+        {
+          "quantity": "",
+          "cpu": "",
+          "memory": "",
+          "network": "",
+          "storage": ""
+        }
+      ]
+    },
+    "tool": {
+      "graphalytics-platforms-duckdb": {
+        "name": "graphalytics-platforms-duckdb",
+        "version": "0.0.1-SNAPSHOT",
+        "link": "https://github.com/ldbc/ldbc_graphalytics_duckdb"
+      },
+      "graphalytics-core": {
+        "name": "graphalytics-core",
+        "version": "1.10.0",
+        "link": "https://github.com/ldbc/ldbc_graphalytics"
+      }
+    },
+    "pricing": ""
+  },
+  "benchmark": {
+    "type": "custom",
+    "name": "Custom Benchmark",
+    "duration": "3291618",
+    "timeout": "3600",
+    "resources": {},
+    "output": {
+      "required": "-",
+      "directory": "./output/"
+    },
+    "validation": {
+      "required": "-",
+      "directory": "/home/daan/Downloads/graphalytics/"
+    },
+    "configurations": {
+      "graph.datagen-8_9-fb.edge-properties.types": "real",
+      "environment.machine.memory": "",
+      "graph.datagen-8_3-zf.cdlp.max-iterations": "10",
+      "graph.datagen-9_4-fb.sssp.weight-property": "weight",
+      "graph.graph500-27.meta.vertices": "63081040",
+      "graph.test-bfs-undirected.vertex-file": "test-bfs-undirected.v",
+      "graph.cit-Patents.algorithms": "bfs",
+      "graph.datagen-8_9-fb.sssp.source-vertex": "6",
+      "graph.graph500-24.edge-file": "graph500-24.e",
+      "graph.datagen-8_4-fb.vertex-file": "datagen-8_4-fb.v",
+      "graph.datagen-9_1-fb.meta.vertices": "16087483",
+      "graph.example-undirected.meta.vertices": "9",
+      "graph.com-friendster.cdlp.max-iterations": "10",
+      "graph.test-pr-directed.edge-file": "test-pr-directed.e",
+      "graph.cit-Patents.vertex-file": "cit-Patents.v",
+      "graph.datagen-7_9-fb.vertex-file": "datagen-7_9-fb.v",
+      "graph.test-bfs-undirected.bfs.source-vertex": "1",
+      "graph.kgs.cdlp.max-iterations": "10",
+      "graph.kgs.meta.vertices": "832247",
+      "environment.machine.storage": "",
+      "graph.datagen-8_7-zf.bfs.source-vertex": "6",
+      "benchmark.runner.max-memory": "",
+      "graph.datagen-sf3k-fb.pr.num-iterations": "10",
+      "graph.datagen-8_3-zf.meta.vertices": "53525014",
+      "graph.datagen-8_1-fb.algorithms": "bfs",
+      "graph.datagen-7_7-zf.meta.edges": "32791267",
+      "graph.datagen-8_7-zf.vertex-file": "datagen-8_7-zf.v",
+      "graph.datagen-8_8-zf.meta.vertices": "168308893",
+      "graph.datagen-9_2-zf.vertex-file": "datagen-9_2-zf.v",
+      "graph.dota-league.cdlp.max-iterations": "10",
+      "graph.datagen-sf3k-fb.pr.damping-factor": "0.85",
+      "graph.datagen-8_5-fb.sssp.source-vertex": "6",
+      "graph.datagen-8_8-zf.edge-properties.types": "real",
+      "graph.graph500-22.cdlp.max-iterations": "10",
+      "graph.graph500-23.algorithms": "bfs",
+      "graph.graph500-22.edge-file": "graph500-22.e",
+      "graph.datagen-8_0-fb.edge-properties.names": "weight",
+      "graph.datagen-8_0-fb.meta.vertices": "1706561",
+      "graph.example-undirected.edge-properties.names": "weight",
+      "graph.datagen-8_0-fb.algorithms": "bfs",
+      "graph.datagen-9_4-fb.edge-properties.types": "real",
+      "graph.datagen-7_7-zf.algorithms": "bfs",
+      "graph.datagen-8_0-fb.bfs.source-vertex": "6",
+      "graph.twitter_mpi.cdlp.max-iterations": "10",
+      "graph.graph500-22.bfs.source-vertex": "248533",
+      "graph.graph500-30.pr.damping-factor": "0.85",
+      "graph.example-directed.bfs.source-vertex": "1",
+      "graph.datagen-9_1-fb.edge-properties.types": "real",
+      "graph.datagen-sf10k-fb.algorithms": "bfs",
+      "graph.datagen-8_5-fb.vertex-file": "datagen-8_5-fb.v",
+      "graph.datagen-sf10k-fb.vertex-file": "datagen-sf10k-fb.v",
+      "graph.datagen-8_9-fb.cdlp.max-iterations": "10",
+      "graph.com-friendster.meta.edges": "1806067135",
+      "graph.graph500-26.meta.vertices": "32804978",
+      "graph.datagen-7_8-zf.algorithms": "bfs",
+      "graph.datagen-9_2-zf.sssp.weight-property": "weight",
+      "graph.datagen-9_2-zf.sssp.source-vertex": "6",
+      "graph.datagen-7_5-fb.algorithms": "bfs",
+      "graph.graph500-24.bfs.source-vertex": "2592222",
+      "graph.datagen-7_6-fb.edge-file": "datagen-7_6-fb.e",
+      "graph.datagen-8_8-zf.bfs.source-vertex": "6",
+      "graph.test-wcc-directed.meta.edges": "10",
+      "graph.dota-league.meta.vertices": "61170",
+      "graph.datagen-sf10k-fb.cdlp.max-iterations": "10",
+      "graph.datagen-7_7-zf.meta.vertices": "13180508",
+      "graph.datagen-7_5-fb.meta.edges": "34185747",
+      "graph.example-directed.edge-properties.types": "real",
+      "graph.datagen-7_8-zf.edge-file": "datagen-7_8-zf.e",
+      "graph.test-pr-directed.pr.damping-factor": "0.85",
+      "graph.test-pr-undirected.pr.num-iterations": "26",
+      "graph.datagen-9_2-zf.pr.damping-factor": "0.85",
+      "graph.datagen-9_3-zf.pr.num-iterations": "10",
+      "graph.datagen-9_3-zf.edge-properties.types": "real",
+      "graph.graph500-28.meta.vertices": "121242388",
+      "graph.test-sssp-undirected.algorithms": "sssp",
+      "graph.datagen-7_5-fb.edge-properties.names": "weight",
+      "graph.test-wcc-directed.vertex-file": "test-wcc-directed.v",
+      "graph.datagen-8_2-zf.bfs.source-vertex": "6",
+      "graph.test-bfs-undirected.directed": "false",
+      "graph.test-sssp-undirected.sssp.source-vertex": "1",
+      "graph.twitter_mpi.meta.edges": "1963263508",
+      "graph.datagen-7_7-zf.edge-properties.names": "weight",
+      "graph.dota-league.edge-properties.types": "real",
+      "graph.datagen-9_4-fb.edge-properties.names": "weight",
+      "graph.datagen-9_3-zf.vertex-file": "datagen-9_3-zf.v",
+      "graph.datagen-7_9-fb.edge-properties.names": "weight",
+      "graph.datagen-8_9-fb.sssp.weight-property": "weight",
+      "graph.datagen-8_2-zf.sssp.source-vertex": "6",
+      "graph.graph500-26.cdlp.max-iterations": "10",
+      "graph.test-lcc-undirected.directed": "false",
+      "graph.graph500-26.bfs.source-vertex": "62455266",
+      "graph.test-pr-undirected.vertex-file": "test-pr-undirected.v",
+      "graph.datagen-9_4-fb.meta.vertices": "29310565",
+      "graph.test-cdlp-undirected.edge-file": "test-cdlp-undirected.e",
+      "graph.test-bfs-undirected.edge-file": "test-bfs-undirected.e",
+      "graph.graph500-27.bfs.source-vertex": "0",
+      "graph.test-sssp-directed.vertex-file": "test-sssp-directed.v",
+      "graph.datagen-8_4-fb.sssp.weight-property": "weight",
+      "graph.datagen-8_1-fb.meta.edges": "134267822",
+      "graph.graph500-27.cdlp.max-iterations": "10",
+      "graph.graph500-30.pr.num-iterations": "10",
+      "graph.graph500-30.vertex-file": "graph500-30.v",
+      "graph.example-undirected.sssp.source-vertex": "2",
+      "graph.twitter_mpi.algorithms": "bfs",
+      "graph.datagen-sf3k-fb.bfs.source-vertex": "933",
+      "graph.test-sssp-undirected.edge-file": "test-sssp-undirected.e",
+      "graph.datagen-7_5-fb.directed": "false",
+      "graph.graph500-25.directed": "false",
+      "graph.datagen-9_1-fb.pr.num-iterations": "10",
+      "graph.datagen-sf10k-fb.pr.num-iterations": "10",
+      "graph.datagen-7_9-fb.edge-file": "datagen-7_9-fb.e",
+      "graph.datagen-8_4-fb.bfs.source-vertex": "6",
+      "graph.wiki-Talk.edge-file": "wiki-Talk.e",
+      "graph.dota-league.pr.damping-factor": "0.85",
+      "graph.graph500-28.algorithms": "bfs",
+      "graph.datagen-9_3-zf.edge-properties.names": "weight",
+      "graph.cit-Patents.edge-file": "cit-Patents.e",
+      "graph.twitter_mpi.edge-file": "twitter_mpi.e",
+      "graph.cit-Patents.directed": "true",
+      "graph.datagen-7_5-fb.edge-properties.types": "real",
+      "graph.test-wcc-undirected.edge-file": "test-wcc-undirected.e",
+      "graph.datagen-8_5-fb.directed": "false",
+      "graph.datagen-8_9-fb.directed": "false",
+      "graph.datagen-8_5-fb.cdlp.max-iterations": "10",
+      "graph.cit-Patents.meta.vertices": "3774768",
+      "graph.datagen-7_6-fb.meta.edges": "42162988",
+      "graph.datagen-8_2-zf.pr.num-iterations": "10",
+      "graph.graph500-29.meta.vertices": "232999630",
+      "graph.datagen-8_0-fb.meta.edges": "107507376",
+      "graph.datagen-sf3k-fb.edge-file": "datagen-sf3k-fb.e",
+      "graph.datagen-9_0-fb.vertex-file": "datagen-9_0-fb.v",
+      "graph.graph500-23.bfs.source-vertex": "7348998",
+      "graph.test-sssp-undirected.meta.vertices": "12",
+      "graph.datagen-9_1-fb.sssp.source-vertex": "6",
+      "graph.datagen-8_4-fb.edge-file": "datagen-8_4-fb.e",
+      "graph.wiki-Talk.meta.edges": "5021410",
+      "graph.datagen-9_0-fb.pr.damping-factor": "0.85",
+      "graph.datagen-8_6-fb.vertex-file": "datagen-8_6-fb.v",
+      "graph.datagen-8_1-fb.directed": "false",
+      "graph.example-undirected.directed": "false",
+      "graph.datagen-7_9-fb.directed": "false",
+      "platform.acronym": "duckdb",
+      "graph.test-bfs-directed.directed": "true",
+      "graph.datagen-7_5-fb.edge-file": "datagen-7_5-fb.e",
+      "graph.test-sssp-directed.sssp.source-vertex": "1",
+      "graph.kgs.algorithms": "bfs",
+      "graph.test-cdlp-directed.algorithms": "cdlp",
+      "graph.com-friendster.edge-file": "com-friendster.e",
+      "graph.dota-league.sssp.weight-property": "weight",
+      "graph.datagen-7_9-fb.meta.vertices": "1387587",
+      "graph.datagen-8_1-fb.edge-properties.names": "weight",
+      "graph.wiki-Talk.algorithms": "bfs",
+      "graph.graph500-25.vertex-file": "graph500-25.v",
+      "graph.test-sssp-directed.edge-properties.names": "weight",
+      "graph.datagen-8_2-zf.algorithms": "bfs",
+      "graph.com-friendster.pr.damping-factor": "0.85",
+      "graph.graph500-28.vertex-file": "graph500-28.v",
+      "graph.datagen-9_1-fb.directed": "false",
+      "graph.datagen-9_3-zf.meta.edges": "1309998551",
+      "graph.example-undirected.bfs.source-vertex": "2",
+      "graph.kgs.sssp.weight-property": "weight",
+      "graph.graph500-29.vertex-file": "graph500-29.v",
+      "graph.test-wcc-directed.meta.vertices": "8",
+      "graph.datagen-7_6-fb.pr.damping-factor": "0.85",
+      "graph.test-bfs-undirected.algorithms": "bfs",
+      "environment.machine.cpu": "",
+      "graph.test-sssp-undirected.vertex-file": "test-sssp-undirected.v",
+      "graph.datagen-7_7-zf.sssp.weight-property": "weight",
+      "environment.acronym": "",
+      "graph.dota-league.meta.edges": "50870313",
+      "graph.datagen-sf3k-fb.edge-properties.types": "real",
+      "graph.datagen-8_1-fb.vertex-file": "datagen-8_1-fb.v",
+      "graph.datagen-8_7-zf.pr.num-iterations": "10",
+      "graph.datagen-9_0-fb.meta.edges": "1049527225",
+      "graph.datagen-7_8-zf.meta.vertices": "16521886",
+      "graph.test-wcc-undirected.meta.edges": "7",
+      "graph.example-undirected.edge-file": "example-undirected.e",
+      "graph.datagen-8_8-zf.edge-file": "datagen-8_8-zf.e",
+      "graph.datagen-sf3k-fb.sssp.weight-property": "weight",
+      "graph.graph500-24.vertex-file": "graph500-24.v",
+      "graph.test-cdlp-undirected.meta.edges": "13",
+      "graph.datagen-sf3k-fb.vertex-file": "datagen-sf3k-fb.v",
+      "graph.graph500-27.meta.edges": "2111642032",
+      "graph.datagen-7_6-fb.algorithms": "bfs",
+      "graph.graph500-25.meta.vertices": "17062472",
+      "graph.datagen-7_8-zf.directed": "false",
+      "graph.datagen-9_3-zf.sssp.weight-property": "weight",
+      "graph.datagen-8_5-fb.bfs.source-vertex": "6",
+      "graph.example-directed.vertex-file": "example-directed.v",
+      "graph.datagen-8_3-zf.directed": "false",
+      "graph.example-directed.algorithms": "bfs",
+      "graph.kgs.sssp.source-vertex": "239044",
+      "graph.datagen-7_6-fb.edge-properties.names": "weight",
+      "graph.datagen-8_1-fb.cdlp.max-iterations": "10",
+      "graph.datagen-8_9-fb.edge-properties.names": "weight",
+      "graph.test-wcc-directed.directed": "true",
+      "graph.example-undirected.meta.edges": "12",
+      "graph.test-lcc-undirected.edge-file": "test-lcc-undirected.e",
+      "graph.datagen-8_8-zf.directed": "false",
+      "graph.datagen-8_9-fb.algorithms": "bfs",
+      "graph.graph500-23.pr.damping-factor": "0.85",
+      "graph.datagen-8_7-zf.directed": "false",
+      "graph.graph500-30.algorithms": "bfs",
+      "graph.datagen-8_0-fb.vertex-file": "datagen-8_0-fb.v",
+      "graph.graph500-24.meta.vertices": "8870942",
+      "graph.datagen-8_6-fb.edge-properties.names": "weight",
+      "graph.graph500-28.edge-file": "graph500-28.e",
+      "graph.graph500-29.directed": "false",
+      "benchmark.runner.port": "8012",
+      "graph.datagen-7_9-fb.pr.damping-factor": "0.85",
+      "graph.datagen-8_8-zf.sssp.weight-property": "weight",
+      "graph.graph500-29.bfs.source-vertex": "0",
+      "graph.datagen-9_0-fb.edge-properties.types": "real",
+      "graph.datagen-8_3-zf.algorithms": "bfs",
+      "graph.datagen-7_5-fb.sssp.source-vertex": "6",
+      "graph.com-friendster.directed": "false",
+      "graph.datagen-9_2-zf.meta.edges": "1042340732",
+      "graph.datagen-7_7-zf.directed": "false",
+      "graph.datagen-8_0-fb.sssp.weight-property": "weight",
+      "benchmark.description": "",
+      "graph.test-pr-directed.pr.num-iterations": "14",
+      "graph.datagen-8_3-zf.vertex-file": "datagen-8_3-zf.v",
+      "graph.graph500-22.algorithms": "bfs",
+      "graph.graph500-23.pr.num-iterations": "10",
+      "benchmark.custom.validation-required": "true",
+      "graph.datagen-8_1-fb.sssp.source-vertex": "6",
+      "graph.datagen-9_0-fb.meta.vertices": "12857671",
+      "graph.datagen-8_2-zf.sssp.weight-property": "weight",
+      "graph.datagen-7_7-zf.vertex-file": "datagen-7_7-zf.v",
+      "graph.datagen-8_5-fb.meta.vertices": "4599739",
+      "graph.test-sssp-directed.edge-file": "test-sssp-directed.e",
+      "graph.graph500-27.edge-file": "graph500-27.e",
+      "graph.graph500-24.pr.damping-factor": "0.85",
+      "graph.datagen-8_0-fb.sssp.source-vertex": "6",
+      "graph.datagen-9_1-fb.edge-properties.names": "weight",
+      "graph.datagen-8_8-zf.algorithms": "bfs",
+      "benchmark.custom.graphs": "graph500-22",
+      "graph.test-sssp-directed.meta.edges": "13",
+      "graph.datagen-8_9-fb.edge-file": "datagen-8_9-fb.e",
+      "graph.datagen-8_7-zf.cdlp.max-iterations": "10",
+      "graph.example-directed.sssp.source-vertex": "1",
+      "graph.kgs.pr.damping-factor": "0.85",
+      "graph.datagen-9_4-fb.pr.damping-factor": "0.85",
+      "graph.datagen-9_2-zf.edge-properties.names": "weight",
+      "environment.machine.network": "",
+      "graph.twitter_mpi.vertex-file": "twitter_mpi.v",
+      "graph.datagen-8_1-fb.bfs.source-vertex": "6",
+      "graph.test-sssp-undirected.directed": "false",
+      "graph.datagen-9_3-zf.pr.damping-factor": "0.85",
+      "graph.datagen-8_1-fb.pr.num-iterations": "10",
+      "graph.datagen-8_2-zf.pr.damping-factor": "0.85",
+      "graph.graph500-26.edge-file": "graph500-26.e",
+      "graph.datagen-9_1-fb.meta.edges": "1342158397",
+      "graph.datagen-9_3-zf.directed": "false",
+      "graph.datagen-8_3-zf.pr.num-iterations": "10",
+      "graph.test-sssp-undirected.edge-properties.names": "weight",
+      "graph.datagen-7_8-zf.pr.damping-factor": "0.85",
+      "graph.graph500-25.algorithms": "bfs",
+      "graph.test-lcc-undirected.algorithms": "lcc",
+      "graph.test-cdlp-undirected.vertex-file": "test-cdlp-undirected.v",
+      "graph.datagen-8_3-zf.bfs.source-vertex": "6",
+      "graph.datagen-9_1-fb.sssp.weight-property": "weight",
+      "graph.graph500-23.meta.vertices": "4610222",
+      "graph.graph500-26.directed": "false",
+      "graph.datagen-8_0-fb.edge-properties.types": "real",
+      "environment.link": "",
+      "graph.dota-league.pr.num-iterations": "10",
+      "graph.datagen-7_8-zf.meta.edges": "41025255",
+      "graph.graph500-28.bfs.source-vertex": "0",
+      "graph.test-bfs-directed.edge-file": "test-bfs-directed.e",
+      "graph.datagen-9_4-fb.meta.edges": "2588948669",
+      "graph.datagen-8_4-fb.cdlp.max-iterations": "10",
+      "graph.datagen-7_6-fb.directed": "false",
+      "platform.link": "https://git.avantgraph.io/ag/ldbc-graphalytics-platforms-duckdb",
+      "graph.datagen-9_1-fb.pr.damping-factor": "0.85",
+      "graph.datagen-sf10k-fb.pr.damping-factor": "0.85",
+      "benchmark.executor.port": "8011",
+      "graph.datagen-8_0-fb.pr.damping-factor": "0.85",
+      "graph.graph500-22.pr.num-iterations": "10",
+      "graph.test-lcc-directed.algorithms": "lcc",
+      "graph.test-sssp-directed.directed": "true",
+      "graph.datagen-8_2-zf.edge-file": "datagen-8_2-zf.e",
+      "graph.datagen-8_4-fb.edge-properties.types": "real",
+      "graph.datagen-8_6-fb.directed": "false",
+      "graph.example-directed.cdlp.max-iterations": "2",
+      "graph.cit-Patents.meta.edges": "16518948",
+      "graph.test-bfs-undirected.meta.vertices": "10",
+      "graph.graph500-29.algorithms": "bfs",
+      "graph.datagen-9_1-fb.edge-file": "datagen-9_1-fb.e",
+      "benchmark.custom.output-required": "true",
+      "graph.graph500-23.meta.edges": "129333677",
+      "graph.datagen-sf10k-fb.edge-properties.names": "weight",
+      "graph.test-cdlp-undirected.cdlp.max-iterations": "5",
+      "graph.graph500-29.pr.num-iterations": "10",
+      "graph.datagen-8_2-zf.edge-properties.names": "weight",
+      "graph.com-friendster.algorithms": "bfs",
+      "graph.graph500-23.directed": "false",
+      "graph.datagen-sf10k-fb.edge-file": "datagen-sf10k-fb.e",
+      "graph.datagen-8_7-zf.algorithms": "bfs",
+      "graph.test-cdlp-directed.directed": "true",
+      "graph.graph500-30.cdlp.max-iterations": "10",
+      "graph.datagen-7_6-fb.sssp.source-vertex": "6",
+      "graph.datagen-8_8-zf.sssp.source-vertex": "6",
+      "graph.datagen-8_4-fb.meta.vertices": "3809084",
+      "graph.datagen-7_6-fb.bfs.source-vertex": "6",
+      "graph.test-cdlp-directed.cdlp.max-iterations": "5",
+      "graph.test-cdlp-undirected.meta.vertices": "8",
+      "graph.datagen-8_3-zf.edge-file": "datagen-8_3-zf.e",
+      "graph.graph500-22.meta.vertices": "2396657",
+      "graph.com-friendster.bfs.source-vertex": "101",
+      "graph.datagen-7_9-fb.meta.edges": "85670523",
+      "graph.test-lcc-undirected.meta.vertices": "9",
+      "environment.machine.quantity": "",
+      "graph.datagen-7_5-fb.sssp.weight-property": "weight",
+      "graph.graph500-24.algorithms": "bfs",
+      "graph.example-undirected.pr.num-iterations": "2",
+      "graph.graph500-29.pr.damping-factor": "0.85",
+      "graphs.validation-directory": "/home/daan/Downloads/graphalytics/",
+      "graph.example-directed.sssp.weight-property": "weight",
+      "graph.datagen-8_1-fb.sssp.weight-property": "weight",
+      "graph.datagen-8_6-fb.algorithms": "bfs",
+      "graph.datagen-8_7-zf.edge-properties.names": "weight",
+      "graph.datagen-8_9-fb.pr.num-iterations": "10",
+      "graph.test-wcc-undirected.meta.vertices": "8",
+      "graph.datagen-8_0-fb.cdlp.max-iterations": "10",
+      "graph.datagen-8_1-fb.edge-properties.types": "real",
+      "graph.graph500-23.edge-file": "graph500-23.e",
+      "graph.test-wcc-undirected.directed": "false",
+      "graph.graph500-28.pr.damping-factor": "0.85",
+      "graph.test-pr-undirected.meta.vertices": "50",
+      "graph.datagen-8_7-zf.meta.vertices": "145050709",
+      "graph.datagen-8_6-fb.meta.edges": "421988619",
+      "graph.datagen-8_9-fb.meta.vertices": "10572901",
+      "graph.datagen-8_9-fb.pr.damping-factor": "0.85",
+      "graph.dota-league.bfs.source-vertex": "287770",
+      "graph.graph500-27.pr.damping-factor": "0.85",
+      "graph.datagen-sf10k-fb.directed": "false",
+      "graph.graph500-30.edge-file": "graph500-30.e",
+      "graph.datagen-7_6-fb.meta.vertices": "754147",
+      "graph.test-lcc-undirected.meta.edges": "12",
+      "graph.graph500-28.pr.num-iterations": "10",
+      "graph.datagen-7_9-fb.cdlp.max-iterations": "10",
+      "graph.datagen-8_5-fb.meta.edges": "332026902",
+      "graph.datagen-8_6-fb.sssp.weight-property": "weight",
+      "benchmark.name": "Custom Benchmark",
+      "graph.test-lcc-directed.meta.edges": "17",
+      "graph.test-cdlp-directed.meta.vertices": "8",
+      "graph.datagen-7_7-zf.sssp.source-vertex": "6",
+      "graph.datagen-sf10k-fb.edge-properties.types": "real",
+      "graph.datagen-8_4-fb.pr.num-iterations": "10",
+      "graph.test-pr-directed.vertex-file": "test-pr-directed.v",
+      "graph.datagen-8_5-fb.edge-properties.names": "weight",
+      "graph.test-wcc-undirected.vertex-file": "test-wcc-undirected.v",
+      "benchmark.custom.timeout": "3600",
+      "graph.datagen-7_5-fb.bfs.source-vertex": "6",
+      "graph.datagen-9_0-fb.edge-file": "datagen-9_0-fb.e",
+      "graph.datagen-8_1-fb.edge-file": "datagen-8_1-fb.e",
+      "graph.datagen-8_8-zf.meta.edges": "413354288",
+      "graph.datagen-7_8-zf.sssp.weight-property": "weight",
+      "graph.datagen-9_1-fb.cdlp.max-iterations": "10",
+      "graph.test-sssp-directed.meta.vertices": "10",
+      "graph.graph500-24.cdlp.max-iterations": "10",
+      "graph.graph500-25.pr.damping-factor": "0.85",
+      "graph.example-undirected.pr.damping-factor": "0.85",
+      "platform.name": "DuckDB",
+      "graph.datagen-9_2-zf.bfs.source-vertex": "6",
+      "graph.graph500-25.edge-file": "graph500-25.e",
+      "graph.test-pr-undirected.meta.edges": "113",
+      "graph.datagen-8_3-zf.edge-properties.types": "real",
+      "graph.wiki-Talk.pr.num-iterations": "10",
+      "graph.test-bfs-directed.meta.vertices": "10",
+      "graph.datagen-9_4-fb.sssp.source-vertex": "6",
+      "graph.test-pr-directed.algorithms": "pr",
+      "graph.datagen-8_2-zf.meta.vertices": "43734497",
+      "graph.test-sssp-directed.sssp.weight-property": "weight",
+      "graph.datagen-8_2-zf.vertex-file": "datagen-8_2-zf.v",
+      "graph.graph500-26.meta.edges": "1051922853",
+      "graph.graph500-30.directed": "false",
+      "graph.graph500-25.cdlp.max-iterations": "10",
+      "graph.graph500-30.meta.vertices": "447797986",
+      "graph.datagen-9_4-fb.cdlp.max-iterations": "10",
+      "graph.test-bfs-directed.meta.edges": "17",
+      "graph.datagen-9_1-fb.algorithms": "bfs",
+      "graph.datagen-8_9-fb.vertex-file": "datagen-8_9-fb.v",
+      "graph.wiki-Talk.bfs.source-vertex": "2",
+      "benchmark.custom.algorithms": "WCC",
+      "graph.datagen-9_3-zf.bfs.source-vertex": "6",
+      "graph.wiki-Talk.vertex-file": "wiki-Talk.v",
+      "graph.graph500-27.pr.num-iterations": "10",
+      "graph.datagen-9_4-fb.vertex-file": "datagen-9_4-fb.v",
+      "graph.datagen-9_2-zf.directed": "false",
+      "graph.datagen-9_2-zf.edge-file": "datagen-9_2-zf.e",
+      "graph.datagen-9_3-zf.edge-file": "datagen-9_3-zf.e",
+      "graph.datagen-sf3k-fb.algorithms": "bfs",
+      "graph.example-directed.directed": "true",
+      "graph.datagen-8_1-fb.pr.damping-factor": "0.85",
+      "graph.datagen-9_2-zf.cdlp.max-iterations": "10",
+      "graph.graph500-26.algorithms": "bfs",
+      "graph.datagen-7_9-fb.edge-properties.types": "real",
+      "graph.datagen-8_5-fb.algorithms": "bfs",
+      "environment.name": "",
+      "graph.datagen-8_3-zf.sssp.source-vertex": "6",
+      "graphs.output-directory": "./output/",
+      "graph.datagen-sf3k-fb.meta.edges": "2912009743",
+      "graph.test-bfs-directed.algorithms": "bfs",
+      "graph.datagen-sf3k-fb.edge-properties.names": "weight",
+      "graph.datagen-8_4-fb.pr.damping-factor": "0.85",
+      "graph.example-directed.meta.edges": "17",
+      "graph.wiki-Talk.cdlp.max-iterations": "10",
+      "graph.datagen-8_5-fb.pr.num-iterations": "10",
+      "graph.example-undirected.sssp.weight-property": "weight",
+      "graph.kgs.pr.num-iterations": "10",
+      "graph.example-directed.pr.num-iterations": "2",
+      "graph.datagen-7_6-fb.cdlp.max-iterations": "10",
+      "graph.test-bfs-directed.bfs.source-vertex": "1",
+      "graph.graph500-22.pr.damping-factor": "0.85",
+      "graph.graph500-29.edge-file": "graph500-29.e",
+      "graph.kgs.edge-properties.types": "real",
+      "graph.datagen-8_0-fb.pr.num-iterations": "10",
+      "graph.graph500-22.meta.edges": "64155735",
+      "graph.test-cdlp-directed.edge-file": "test-cdlp-directed.e",
+      "graph.datagen-9_2-zf.meta.vertices": "434943376",
+      "graph.datagen-7_7-zf.pr.damping-factor": "0.85",
+      "graph.datagen-7_8-zf.edge-properties.types": "real",
+      "graph.datagen-8_4-fb.algorithms": "bfs",
+      "graph.graph500-28.directed": "false",
+      "graph.test-sssp-undirected.sssp.weight-property": "weight",
+      "graph.datagen-sf10k-fb.sssp.source-vertex": "6",
+      "graph.graph500-30.bfs.source-vertex": "0",
+      "graph.datagen-8_8-zf.pr.damping-factor": "0.85",
+      "graph.datagen-7_8-zf.sssp.source-vertex": "6",
+      "graph.datagen-7_5-fb.vertex-file": "datagen-7_5-fb.v",
+      "graph.datagen-8_1-fb.meta.vertices": "2072117",
+      "graph.datagen-7_9-fb.sssp.weight-property": "weight",
+      "graph.dota-league.directed": "false",
+      "graph.twitter_mpi.bfs.source-vertex": "420",
+      "graph.datagen-8_6-fb.sssp.source-vertex": "6",
+      "graph.graph500-28.cdlp.max-iterations": "10",
+      "graph.datagen-7_7-zf.cdlp.max-iterations": "10",
+      "graph.cit-Patents.bfs.source-vertex": "6009541",
+      "graph.datagen-8_9-fb.bfs.source-vertex": "6",
+      "graph.datagen-9_0-fb.edge-properties.names": "weight",
+      "graph.datagen-sf3k-fb.meta.vertices": "33484375",
+      "graph.graph500-24.pr.num-iterations": "10",
+      "graph.graph500-24.meta.edges": "260379520",
+      "graph.wiki-Talk.directed": "true",
+      "graph.graph500-26.pr.damping-factor": "0.85",
+      "graph.datagen-8_3-zf.edge-properties.names": "weight",
+      "graph.graph500-29.cdlp.max-iterations": "10",
+      "graph.datagen-7_8-zf.pr.num-iterations": "10",
+      "graph.datagen-7_9-fb.algorithms": "bfs",
+      "graph.datagen-8_6-fb.pr.damping-factor": "0.85",
+      "graph.datagen-8_8-zf.cdlp.max-iterations": "10",
+      "graph.datagen-7_6-fb.pr.num-iterations": "10",
+      "graph.datagen-7_8-zf.vertex-file": "datagen-7_8-zf.v",
+      "graph.datagen-7_5-fb.pr.damping-factor": "0.85",
+      "graph.datagen-8_0-fb.edge-file": "datagen-8_0-fb.e",
+      "graph.test-pr-directed.meta.vertices": "50",
+      "graph.datagen-8_7-zf.edge-properties.types": "real",
+      "graph.test-lcc-directed.vertex-file": "test-lcc-directed.v",
+      "graph.datagen-8_6-fb.cdlp.max-iterations": "10",
+      "graph.dota-league.edge-file": "dota-league.e",
+      "graph.graph500-26.vertex-file": "graph500-26.v",
+      "graph.graph500-27.algorithms": "bfs",
+      "benchmark.type": "custom",
+      "graph.datagen-9_0-fb.algorithms": "bfs",
+      "graph.test-cdlp-undirected.algorithms": "cdlp",
+      "graph.datagen-8_7-zf.sssp.source-vertex": "6",
+      "graph.graph500-27.vertex-file": "graph500-27.v",
+      "graph.graph500-24.directed": "false",
+      "graph.kgs.edge-properties.names": "weight",
+      "graph.datagen-8_6-fb.meta.vertices": "5667674",
+      "graph.datagen-8_5-fb.edge-properties.types": "real",
+      "graph.datagen-9_4-fb.directed": "false",
+      "graph.test-cdlp-directed.vertex-file": "test-cdlp-directed.v",
+      "graph.example-directed.edge-file": "example-directed.e",
+      "graph.datagen-7_5-fb.pr.num-iterations": "10",
+      "graph.kgs.edge-file": "kgs.e",
+      "graph.datagen-7_6-fb.vertex-file": "datagen-7_6-fb.v",
+      "graph.test-bfs-directed.vertex-file": "test-bfs-directed.v",
+      "graph.test-cdlp-directed.meta.edges": "18",
+      "graph.datagen-8_2-zf.cdlp.max-iterations": "10",
+      "graph.kgs.directed": "false",
+      "graph.datagen-9_0-fb.cdlp.max-iterations": "10",
+      "graph.test-lcc-directed.directed": "true",
+      "graph.datagen-8_7-zf.edge-file": "datagen-8_7-zf.e",
+      "graph.graph500-28.meta.edges": "4236163958",
+      "graph.cit-Patents.pr.damping-factor": "0.85",
+      "graph.dota-league.sssp.source-vertex": "287770",
+      "graph.datagen-9_2-zf.edge-properties.types": "real",
+      "graph.graph500-23.vertex-file": "graph500-23.v",
+      "graph.graph500-22.vertex-file": "graph500-22.v",
+      "graph.datagen-7_9-fb.sssp.source-vertex": "6",
+      "graph.test-sssp-undirected.edge-properties.types": "real",
+      "graph.datagen-7_7-zf.bfs.source-vertex": "6",
+      "graph.datagen-9_0-fb.sssp.source-vertex": "6",
+      "graph.test-bfs-undirected.meta.edges": "14",
+      "graph.datagen-9_1-fb.bfs.source-vertex": "6",
+      "graph.datagen-8_3-zf.pr.damping-factor": "0.85",
+      "graphs.names": "[graph500-22, graph500-23, graph500-24, graph500-25, graph500-26, graph500-27, graph500-28, graph500-29, graph500-30, datagen-7_5-fb, datagen-7_6-fb, datagen-7_7-zf, datagen-7_8-zf, datagen-7_9-fb, datagen-8_0-fb, datagen-8_1-fb, datagen-8_2-zf, datagen-8_3-zf, datagen-8_4-fb, datagen-8_5-fb, datagen-8_6-fb, datagen-8_7-zf, datagen-8_8-zf, datagen-8_9-fb, datagen-9_0-fb, datagen-9_1-fb, datagen-9_2-zf, datagen-9_3-zf, datagen-9_4-fb, datagen-sf3k-fb, datagen-sf10k-fb, dota-league, com-friendster, twitter_mpi, cit-Patents, kgs, wiki-Talk, test-bfs-directed, test-bfs-undirected, test-cdlp-directed, test-cdlp-undirected, test-lcc-directed, test-lcc-undirected, test-pr-directed, test-pr-undirected, test-sssp-directed, test-sssp-undirected, test-wcc-directed, test-wcc-undirected, example-directed, example-undirected]",
+      "graph.test-lcc-directed.edge-file": "test-lcc-directed.e",
+      "graph.twitter_mpi.pr.damping-factor": "0.85",
+      "graph.datagen-8_2-zf.directed": "false",
+      "graph.datagen-9_0-fb.sssp.weight-property": "weight",
+      "graph.datagen-7_9-fb.pr.num-iterations": "10",
+      "graph.cit-Patents.pr.num-iterations": "10",
+      "graph.datagen-9_3-zf.cdlp.max-iterations": "10",
+      "graph.datagen-7_6-fb.sssp.weight-property": "weight",
+      "graph.datagen-8_3-zf.sssp.weight-property": "weight",
+      "graph.test-cdlp-undirected.directed": "false",
+      "graph.dota-league.edge-properties.names": "weight",
+      "graph.datagen-8_7-zf.meta.edges": "340157363",
+      "graph.datagen-7_8-zf.bfs.source-vertex": "6",
+      "graph.com-friendster.meta.vertices": "65608366",
+      "graph.graph500-22.directed": "false",
+      "graph.test-wcc-undirected.algorithms": "wcc",
+      "graph.graph500-23.cdlp.max-iterations": "10",
+      "graph.datagen-8_6-fb.bfs.source-vertex": "6",
+      "graph.datagen-9_4-fb.edge-file": "datagen-9_4-fb.e",
+      "graph.com-friendster.pr.num-iterations": "10",
+      "graph.twitter_mpi.pr.num-iterations": "10",
+      "graph.datagen-7_8-zf.edge-properties.names": "weight",
+      "graph.datagen-8_2-zf.edge-properties.types": "real",
+      "graph.datagen-9_0-fb.bfs.source-vertex": "6",
+      "graph.datagen-sf3k-fb.directed": "false",
+      "graph.datagen-8_4-fb.edge-properties.names": "weight",
+      "graph.datagen-8_5-fb.edge-file": "datagen-8_5-fb.e",
+      "graph.datagen-8_5-fb.sssp.weight-property": "weight",
+      "graph.test-lcc-directed.meta.vertices": "10",
+      "graph.example-directed.edge-properties.names": "weight",
+      "graph.wiki-Talk.meta.vertices": "2394385",
+      "graph.datagen-sf10k-fb.sssp.weight-property": "weight",
+      "graph.datagen-9_1-fb.vertex-file": "datagen-9_1-fb.v",
+      "graph.datagen-sf10k-fb.bfs.source-vertex": "933",
+      "graph.test-sssp-directed.algorithms": "sssp",
+      "graph.datagen-8_4-fb.meta.edges": "269479177",
+      "graph.graph500-29.meta.edges": "8493569115",
+      "graph.datagen-9_4-fb.pr.num-iterations": "10",
+      "graph.graph500-25.bfs.source-vertex": "24460635",
+      "graph.example-undirected.cdlp.max-iterations": "2",
+      "graph.kgs.bfs.source-vertex": "239044",
+      "graph.datagen-7_7-zf.edge-properties.types": "real",
+      "graph.datagen-9_2-zf.pr.num-iterations": "10",
+      "graph.graph500-27.directed": "false",
+      "graph.datagen-sf3k-fb.cdlp.max-iterations": "10",
+      "graph.kgs.vertex-file": "kgs.v",
+      "graph.datagen-8_7-zf.sssp.weight-property": "weight",
+      "graph.test-pr-undirected.algorithms": "pr",
+      "graph.graph500-25.pr.num-iterations": "10",
+      "graph.datagen-sf3k-fb.sssp.source-vertex": "6",
+      "graph.test-pr-directed.directed": "true",
+      "graph.cit-Patents.cdlp.max-iterations": "10",
+      "graph.datagen-9_4-fb.algorithms": "bfs",
+      "platform.version": "1.0",
+      "graph.test-pr-undirected.pr.damping-factor": "0.85",
+      "graph.datagen-8_8-zf.vertex-file": "datagen-8_8-zf.v",
+      "graph.graph500-30.meta.edges": "17022117362",
+      "graph.wiki-Talk.pr.damping-factor": "0.85",
+      "graph.example-undirected.vertex-file": "example-undirected.v",
+      "graph.datagen-8_4-fb.sssp.source-vertex": "6",
+      "graph.datagen-8_8-zf.edge-properties.names": "weight",
+      "graph.datagen-sf10k-fb.meta.vertices": "100218750",
+      "graph.example-undirected.edge-properties.types": "real",
+      "graph.graph500-26.pr.num-iterations": "10",
+      "graph.test-lcc-undirected.vertex-file": "test-lcc-undirected.v",
+      "graph.dota-league.vertex-file": "dota-league.v",
+      "graph.datagen-7_7-zf.edge-file": "datagen-7_7-zf.e",
+      "graph.datagen-9_3-zf.meta.vertices": "555270053",
+      "graph.datagen-9_3-zf.algorithms": "bfs",
+      "graph.twitter_mpi.directed": "true",
+      "system.pricing": "",
+      "graph.test-sssp-undirected.meta.edges": "14",
+      "benchmark.custom.repetitions": "3",
+      "graph.example-undirected.algorithms": "bfs",
+      "graph.test-pr-undirected.directed": "false",
+      "graph.datagen-8_2-zf.meta.edges": "106440188",
+      "graph.datagen-8_5-fb.pr.damping-factor": "0.85",
+      "graph.dota-league.algorithms": "bfs",
+      "graph.datagen-8_6-fb.edge-file": "datagen-8_6-fb.e",
+      "graph.datagen-8_6-fb.edge-properties.types": "real",
+      "graphs.root-directory": "/home/daan/Downloads/graphalytics/",
+      "graph.datagen-7_7-zf.pr.num-iterations": "10",
+      "graph.com-friendster.vertex-file": "com-friendster.v",
+      "graph.graph500-25.meta.edges": "523602831",
+      "graph.datagen-7_5-fb.meta.vertices": "633432",
+      "graph.test-pr-directed.meta.edges": "246",
+      "graph.twitter_mpi.meta.vertices": "52579678",
+      "graph.datagen-8_6-fb.pr.num-iterations": "10",
+      "graph.test-sssp-directed.edge-properties.types": "real",
+      "graph.test-pr-undirected.edge-file": "test-pr-undirected.e",
+      "graph.test-wcc-directed.edge-file": "test-wcc-directed.e",
+      "graph.kgs.meta.edges": "17891698",
+      "graph.datagen-7_5-fb.cdlp.max-iterations": "10",
+      "graph.test-wcc-directed.algorithms": "wcc",
+      "graph.datagen-9_2-zf.algorithms": "bfs",
+      "graph.datagen-7_6-fb.edge-properties.types": "real",
+      "graph.datagen-9_0-fb.pr.num-iterations": "10",
+      "graph.datagen-8_3-zf.meta.edges": "130579909",
+      "graph.datagen-8_7-zf.pr.damping-factor": "0.85",
+      "graph.datagen-8_8-zf.pr.num-iterations": "10",
+      "graph.example-directed.pr.damping-factor": "0.85",
+      "graph.datagen-8_0-fb.directed": "false",
+      "graph.datagen-8_9-fb.meta.edges": "848681908",
+      "graph.datagen-9_0-fb.directed": "false",
+      "graph.datagen-7_9-fb.bfs.source-vertex": "6",
+      "graph.datagen-7_8-zf.cdlp.max-iterations": "10",
+      "environment.version": "",
+      "graph.datagen-9_4-fb.bfs.source-vertex": "6",
+      "graph.datagen-9_3-zf.sssp.source-vertex": "6",
+      "graph.example-directed.meta.vertices": "10",
+      "graph.datagen-8_4-fb.directed": "false",
+      "graph.datagen-sf10k-fb.meta.edges": "9404822538"
+    }
+  },
+  "result": {
+    "experiments": {
+      "e634649": {
+        "id": "e634649",
+        "type": "custom:exp",
+        "jobs": [
+          "j716713",
+          "j567797",
+          "j772642",
+          "j631406",
+          "j834607",
+          "j920413",
+          "j527000",
+          "j786385",
+          "j628464",
+          "j663020",
+          "j601018",
+          "j621124",
+          "j607814",
+          "j900855",
+          "j648835",
+          "j636131",
+          "j477570",
+          "j469404",
+          "j543789",
+          "j587119",
+          "j548535",
+          "j826054",
+          "j668033",
+          "j801668",
+          "j554795",
+          "j677075",
+          "j877365",
+          "j635770",
+          "j877372",
+          "j860990",
+          "j918709",
+          "j593707",
+          "j618325",
+          "j886363",
+          "j781165",
+          "j664760",
+          "j679301",
+          "j602168",
+          "j596520",
+          "j653554",
+          "j775110",
+          "j475611"
+        ]
+      }
+    },
+    "jobs": {
+      "j826054": {
+        "id": "j826054",
+        "algorithm": "SSSP",
+        "dataset": "datagen-7_8-zf",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r859859",
+          "r491508",
+          "r804084"
+        ]
+      },
+      "j877365": {
+        "id": "j877365",
+        "algorithm": "CDLP",
+        "dataset": "datagen-7_7-zf",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r606074",
+          "r824783",
+          "r676623"
+        ]
+      },
+      "j772642": {
+        "id": "j772642",
+        "algorithm": "PR",
+        "dataset": "datagen-7_7-zf",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r606912",
+          "r779134",
+          "r866826"
+        ]
+      },
+      "j635770": {
+        "id": "j635770",
+        "algorithm": "CDLP",
+        "dataset": "datagen-7_8-zf",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r645039",
+          "r566846",
+          "r509517"
+        ]
+      },
+      "j920413": {
+        "id": "j920413",
+        "algorithm": "PR",
+        "dataset": "kgs",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r623282",
+          "r467021",
+          "r577561"
+        ]
+      },
+      "j596520": {
+        "id": "j596520",
+        "algorithm": "WCC",
+        "dataset": "kgs",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r662161",
+          "r621898",
+          "r788046"
+        ]
+      },
+      "j775110": {
+        "id": "j775110",
+        "algorithm": "WCC",
+        "dataset": "wiki-Talk",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r539357",
+          "r670721",
+          "r878793"
+        ]
+      },
+      "j663020": {
+        "id": "j663020",
+        "algorithm": "BFS",
+        "dataset": "datagen-7_5-fb",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r895933",
+          "r711341",
+          "r606328"
+        ]
+      },
+      "j631406": {
+        "id": "j631406",
+        "algorithm": "PR",
+        "dataset": "datagen-7_8-zf",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r764629",
+          "r524698",
+          "r796539"
+        ]
+      },
+      "j668033": {
+        "id": "j668033",
+        "algorithm": "SSSP",
+        "dataset": "dota-league",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r719467",
+          "r714251",
+          "r683625"
+        ]
+      },
+      "j607814": {
+        "id": "j607814",
+        "algorithm": "BFS",
+        "dataset": "datagen-7_8-zf",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r865808",
+          "r895242",
+          "r736584"
+        ]
+      },
+      "j567797": {
+        "id": "j567797",
+        "algorithm": "PR",
+        "dataset": "datagen-7_6-fb",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r892807",
+          "r842756",
+          "r832911"
+        ]
+      },
+      "j602168": {
+        "id": "j602168",
+        "algorithm": "WCC",
+        "dataset": "dota-league",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r715391",
+          "r843054",
+          "r725424"
+        ]
+      },
+      "j543789": {
+        "id": "j543789",
+        "algorithm": "SSSP",
+        "dataset": "datagen-7_5-fb",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r504503",
+          "r572979",
+          "r597718"
+        ]
+      },
+      "j548535": {
+        "id": "j548535",
+        "algorithm": "SSSP",
+        "dataset": "datagen-7_7-zf",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r744908",
+          "r606271",
+          "r695574"
+        ]
+      },
+      "j477570": {
+        "id": "j477570",
+        "algorithm": "BFS",
+        "dataset": "wiki-Talk",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r860561",
+          "r839170",
+          "r690256"
+        ]
+      },
+      "j801668": {
+        "id": "j801668",
+        "algorithm": "SSSP",
+        "dataset": "kgs",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r771674",
+          "r605834",
+          "r613823"
+        ]
+      },
+      "j653554": {
+        "id": "j653554",
+        "algorithm": "WCC",
+        "dataset": "graph500-22",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r550882",
+          "r509459",
+          "r891858"
+        ]
+      },
+      "j786385": {
+        "id": "j786385",
+        "algorithm": "PR",
+        "dataset": "wiki-Talk",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r635185",
+          "r657029",
+          "r565508"
+        ]
+      },
+      "j621124": {
+        "id": "j621124",
+        "algorithm": "BFS",
+        "dataset": "datagen-7_7-zf",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r914309",
+          "r677751",
+          "r855656"
+        ]
+      },
+      "j716713": {
+        "id": "j716713",
+        "algorithm": "PR",
+        "dataset": "datagen-7_5-fb",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r501792",
+          "r782964",
+          "r699397"
+        ]
+      },
+      "j679301": {
+        "id": "j679301",
+        "algorithm": "WCC",
+        "dataset": "datagen-7_8-zf",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r831341",
+          "r845589",
+          "r873438"
+        ]
+      },
+      "j475611": {
+        "id": "j475611",
+        "algorithm": "WCC",
+        "dataset": "cit-Patents",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r728181",
+          "r670109",
+          "r758897"
+        ]
+      },
+      "j601018": {
+        "id": "j601018",
+        "algorithm": "BFS",
+        "dataset": "datagen-7_6-fb",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r512258",
+          "r697538",
+          "r650526"
+        ]
+      },
+      "j554795": {
+        "id": "j554795",
+        "algorithm": "CDLP",
+        "dataset": "datagen-7_5-fb",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r525986",
+          "r589252",
+          "r855360"
+        ]
+      },
+      "j636131": {
+        "id": "j636131",
+        "algorithm": "BFS",
+        "dataset": "graph500-22",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r840282",
+          "r693930",
+          "r735473"
+        ]
+      },
+      "j877372": {
+        "id": "j877372",
+        "algorithm": "CDLP",
+        "dataset": "dota-league",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r685795",
+          "r625712",
+          "r719260"
+        ]
+      },
+      "j834607": {
+        "id": "j834607",
+        "algorithm": "PR",
+        "dataset": "dota-league",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r846257",
+          "r724089",
+          "r642533"
+        ]
+      },
+      "j618325": {
+        "id": "j618325",
+        "algorithm": "CDLP",
+        "dataset": "cit-Patents",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r919049",
+          "r695374",
+          "r505363"
+        ]
+      },
+      "j664760": {
+        "id": "j664760",
+        "algorithm": "WCC",
+        "dataset": "datagen-7_7-zf",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r834859",
+          "r686221",
+          "r828613"
+        ]
+      },
+      "j469404": {
+        "id": "j469404",
+        "algorithm": "BFS",
+        "dataset": "cit-Patents",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r705761",
+          "r486634",
+          "r845140"
+        ]
+      },
+      "j918709": {
+        "id": "j918709",
+        "algorithm": "CDLP",
+        "dataset": "graph500-22",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r897784",
+          "r634737",
+          "r855372"
+        ]
+      },
+      "j781165": {
+        "id": "j781165",
+        "algorithm": "WCC",
+        "dataset": "datagen-7_6-fb",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r799685",
+          "r646563",
+          "r470544"
+        ]
+      },
+      "j628464": {
+        "id": "j628464",
+        "algorithm": "PR",
+        "dataset": "cit-Patents",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r708549",
+          "r673006",
+          "r743441"
+        ]
+      },
+      "j886363": {
+        "id": "j886363",
+        "algorithm": "WCC",
+        "dataset": "datagen-7_5-fb",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r665344",
+          "r657172",
+          "r697370"
+        ]
+      },
+      "j677075": {
+        "id": "j677075",
+        "algorithm": "CDLP",
+        "dataset": "datagen-7_6-fb",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r607877",
+          "r874841",
+          "r893325"
+        ]
+      },
+      "j593707": {
+        "id": "j593707",
+        "algorithm": "CDLP",
+        "dataset": "wiki-Talk",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r708122",
+          "r906640",
+          "r780009"
+        ]
+      },
+      "j900855": {
+        "id": "j900855",
+        "algorithm": "BFS",
+        "dataset": "dota-league",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r578635",
+          "r669346",
+          "r713024"
+        ]
+      },
+      "j648835": {
+        "id": "j648835",
+        "algorithm": "BFS",
+        "dataset": "kgs",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r567227",
+          "r841808",
+          "r556137"
+        ]
+      },
+      "j587119": {
+        "id": "j587119",
+        "algorithm": "SSSP",
+        "dataset": "datagen-7_6-fb",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r779318",
+          "r554168",
+          "r849385"
+        ]
+      },
+      "j860990": {
+        "id": "j860990",
+        "algorithm": "CDLP",
+        "dataset": "kgs",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r855343",
+          "r471613",
+          "r718776"
+        ]
+      },
+      "j527000": {
+        "id": "j527000",
+        "algorithm": "PR",
+        "dataset": "graph500-22",
+        "scale": "1",
+        "repetition": "3",
+        "runs": [
+          "r606354",
+          "r851405",
+          "r909892"
+        ]
+      }
+    },
+    "runs": {
+      "r713024": {
+        "id": "r713024",
+        "timestamp": "1759142604790",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "0.706",
+        "processing_time": "0.428"
+      },
+      "r697370": {
+        "id": "r697370",
+        "timestamp": "1759140966246",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "4.624",
+        "processing_time": "4.252"
+      },
+      "r699397": {
+        "id": "r699397",
+        "timestamp": "1759140837037",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "10.023",
+        "processing_time": "9.592"
+      },
+      "r606328": {
+        "id": "r606328",
+        "timestamp": "1759140923210",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "0.857",
+        "processing_time": "0.520"
+      },
+      "r556137": {
+        "id": "r556137",
+        "timestamp": "1759142941406",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "0.741",
+        "processing_time": "0.427"
+      },
+      "r845140": {
+        "id": "r845140",
+        "timestamp": "1759143472316",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "0.819",
+        "processing_time": "0.433"
+      },
+      "r892807": {
+        "id": "r892807",
+        "timestamp": "1759140662305",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "12.759",
+        "processing_time": "12.360"
+      },
+      "r779318": {
+        "id": "r779318",
+        "timestamp": "1759140426109",
+        "success": "true",
+        "load_time": "5.999",
+        "makespan": "2.548",
+        "processing_time": "2.146"
+      },
+      "r697538": {
+        "id": "r697538",
+        "timestamp": "1759140649293",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "1.064",
+        "processing_time": "0.711"
+      },
+      "r782964": {
+        "id": "r782964",
+        "timestamp": "1759140784998",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "9.982",
+        "processing_time": "9.585"
+      },
+      "r855343": {
+        "id": "r855343",
+        "timestamp": "1759142808280",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "5.892",
+        "processing_time": "5.529"
+      },
+      "r467021": {
+        "id": "r467021",
+        "timestamp": "1759142778252",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "5.355",
+        "processing_time": "5.000"
+      },
+      "r897784": {
+        "id": "r897784",
+        "timestamp": "1759143095221",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "19.069",
+        "processing_time": "18.610"
+      },
+      "r895242": {
+        "id": "r895242",
+        "timestamp": "1759141958063",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "8.821",
+        "processing_time": "7.538"
+      },
+      "r895933": {
+        "id": "r895933",
+        "timestamp": "1759140910099",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "0.855",
+        "processing_time": "0.515"
+      },
+      "r685795": {
+        "id": "r685795",
+        "timestamp": "1759142563759",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "9.831",
+        "processing_time": "9.473"
+      },
+      "r606271": {
+        "id": "r606271",
+        "timestamp": "1759141614151",
+        "success": "true",
+        "load_time": "4.995",
+        "makespan": "33.607",
+        "processing_time": "32.297"
+      },
+      "r539357": {
+        "id": "r539357",
+        "timestamp": "1759143345117",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "2.225",
+        "processing_time": "1.884"
+      },
+      "r891858": {
+        "id": "r891858",
+        "timestamp": "1759143036187",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "11.623",
+        "processing_time": "11.148"
+      },
+      "r715391": {
+        "id": "r715391",
+        "timestamp": "1759142549743",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "2.645",
+        "processing_time": "2.342"
+      },
+      "r799685": {
+        "id": "r799685",
+        "timestamp": "1759140499167",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "5.718",
+        "processing_time": "5.330"
+      },
+      "r642533": {
+        "id": "r642533",
+        "timestamp": "1759142637819",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "7.922",
+        "processing_time": "7.612"
+      },
+      "r670109": {
+        "id": "r670109",
+        "timestamp": "1759143529367",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "14.722",
+        "processing_time": "14.307"
+      },
+      "r705761": {
+        "id": "r705761",
+        "timestamp": "1759143679654",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "0.822",
+        "processing_time": "0.439"
+      },
+      "r683625": {
+        "id": "r683625",
+        "timestamp": "1759142483675",
+        "success": "true",
+        "load_time": "4.828",
+        "makespan": "5.694",
+        "processing_time": "5.384"
+      },
+      "r824783": {
+        "id": "r824783",
+        "timestamp": "1759141332943",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "29.135",
+        "processing_time": "28.363"
+      },
+      "r893325": {
+        "id": "r893325",
+        "timestamp": "1759140517184",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "23.194",
+        "processing_time": "22.764"
+      },
+      "r874841": {
+        "id": "r874841",
+        "timestamp": "1759140596251",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "23.197",
+        "processing_time": "22.761"
+      },
+      "r607877": {
+        "id": "r607877",
+        "timestamp": "1759140687324",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "23.185",
+        "processing_time": "22.747"
+      },
+      "r914309": {
+        "id": "r914309",
+        "timestamp": "1759141143839",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "3.596",
+        "processing_time": "2.536"
+      },
+      "r846257": {
+        "id": "r846257",
+        "timestamp": "1759142669850",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "7.906",
+        "processing_time": "7.607"
+      },
+      "r714251": {
+        "id": "r714251",
+        "timestamp": "1759142466655",
+        "success": "true",
+        "load_time": "4.828",
+        "makespan": "5.749",
+        "processing_time": "5.433"
+      },
+      "r906640": {
+        "id": "r906640",
+        "timestamp": "1759143373243",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "3.431",
+        "processing_time": "3.078"
+      },
+      "r645039": {
+        "id": "r645039",
+        "timestamp": "1759142079125",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "37.904",
+        "processing_time": "37.050"
+      },
+      "r662161": {
+        "id": "r662161",
+        "timestamp": "1759142826300",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "4.231",
+        "processing_time": "3.899"
+      },
+      "r725424": {
+        "id": "r725424",
+        "timestamp": "1759142521712",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "2.652",
+        "processing_time": "2.347"
+      },
+      "r841808": {
+        "id": "r841808",
+        "timestamp": "1759142795270",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "0.751",
+        "processing_time": "0.436"
+      },
+      "r860561": {
+        "id": "r860561",
+        "timestamp": "1759143301974",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "0.737",
+        "processing_time": "0.334"
+      },
+      "r470544": {
+        "id": "r470544",
+        "timestamp": "1759140631274",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "5.769",
+        "processing_time": "5.355"
+      },
+      "r695574": {
+        "id": "r695574",
+        "timestamp": "1759141518109",
+        "success": "true",
+        "load_time": "4.995",
+        "makespan": "33.534",
+        "processing_time": "32.230"
+      },
+      "r635185": {
+        "id": "r635185",
+        "timestamp": "1759143286961",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "2.803",
+        "processing_time": "2.406"
+      },
+      "r708122": {
+        "id": "r708122",
+        "timestamp": "1759143401272",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "3.437",
+        "processing_time": "3.088"
+      },
+      "r505363": {
+        "id": "r505363",
+        "timestamp": "1759143629431",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "12.905",
+        "processing_time": "12.422"
+      },
+      "r788046": {
+        "id": "r788046",
+        "timestamp": "1759142954422",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "4.236",
+        "processing_time": "3.898"
+      },
+      "r855360": {
+        "id": "r855360",
+        "timestamp": "1759140807015",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "18.280",
+        "processing_time": "17.862"
+      },
+      "r866826": {
+        "id": "r866826",
+        "timestamp": "1759141253903",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "20.838",
+        "processing_time": "19.813"
+      },
+      "r491508": {
+        "id": "r491508",
+        "timestamp": "1759142258638",
+        "success": "true",
+        "load_time": "6.242",
+        "makespan": "52.536",
+        "processing_time": "50.963"
+      },
+      "r525986": {
+        "id": "r525986",
+        "timestamp": "1759140754879",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "18.396",
+        "processing_time": "17.900"
+      },
+      "r677751": {
+        "id": "r677751",
+        "timestamp": "1759141393977",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "6.053",
+        "processing_time": "4.995"
+      },
+      "r840282": {
+        "id": "r840282",
+        "timestamp": "1759143126241",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "1.876",
+        "processing_time": "1.444"
+      },
+      "r855656": {
+        "id": "r855656",
+        "timestamp": "1759141375964",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "3.595",
+        "processing_time": "2.519"
+      },
+      "r834859": {
+        "id": "r834859",
+        "timestamp": "1759141087814",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "42.096",
+        "processing_time": "41.276"
+      },
+      "r859859": {
+        "id": "r859859",
+        "timestamp": "1759142393690",
+        "success": "true",
+        "load_time": "6.242",
+        "makespan": "52.729",
+        "processing_time": "51.144"
+      },
+      "r554168": {
+        "id": "r554168",
+        "timestamp": "1759140440216",
+        "success": "true",
+        "load_time": "5.999",
+        "makespan": "2.547",
+        "processing_time": "2.142"
+      },
+      "r578635": {
+        "id": "r578635",
+        "timestamp": "1759142657836",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "0.703",
+        "processing_time": "0.427"
+      },
+      "r550882": {
+        "id": "r550882",
+        "timestamp": "1759143140254",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "11.657",
+        "processing_time": "11.175"
+      },
+      "r670721": {
+        "id": "r670721",
+        "timestamp": "1759143359129",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "2.267",
+        "processing_time": "1.917"
+      },
+      "r719260": {
+        "id": "r719260",
+        "timestamp": "1759142616804",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "9.550",
+        "processing_time": "9.206"
+      },
+      "r669346": {
+        "id": "r669346",
+        "timestamp": "1759142689868",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "0.709",
+        "processing_time": "0.428"
+      },
+      "r855372": {
+        "id": "r855372",
+        "timestamp": "1759142974147",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "19.224",
+        "processing_time": "18.707"
+      },
+      "r919049": {
+        "id": "r919049",
+        "timestamp": "1759143504351",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "12.837",
+        "processing_time": "12.404"
+      },
+      "r625712": {
+        "id": "r625712",
+        "timestamp": "1759142701879",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "9.457",
+        "processing_time": "9.107"
+      },
+      "r686221": {
+        "id": "r686221",
+        "timestamp": "1759141413992",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "42.093",
+        "processing_time": "41.277"
+      },
+      "r831341": {
+        "id": "r831341",
+        "timestamp": "1759142174167",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "62.945",
+        "processing_time": "61.969"
+      },
+      "r567227": {
+        "id": "r567227",
+        "timestamp": "1759142911377",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "0.750",
+        "processing_time": "0.441"
+      },
+      "r828613": {
+        "id": "r828613",
+        "timestamp": "1759141196876",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "42.162",
+        "processing_time": "41.352"
+      },
+      "r501792": {
+        "id": "r501792",
+        "timestamp": "1759140875069",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "9.965",
+        "processing_time": "9.576"
+      },
+      "r736584": {
+        "id": "r736584",
+        "timestamp": "1759141897026",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "4.629",
+        "processing_time": "3.351"
+      },
+      "r845589": {
+        "id": "r845589",
+        "timestamp": "1759141776979",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "63.012",
+        "processing_time": "62.062"
+      },
+      "r849385": {
+        "id": "r849385",
+        "timestamp": "1759140455239",
+        "success": "true",
+        "load_time": "5.999",
+        "makespan": "2.548",
+        "processing_time": "2.155"
+      },
+      "r909892": {
+        "id": "r909892",
+        "timestamp": "1759143251330",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "23.139",
+        "processing_time": "22.630"
+      },
+      "r758897": {
+        "id": "r758897",
+        "timestamp": "1759143575397",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "14.720",
+        "processing_time": "14.311"
+      },
+      "r708549": {
+        "id": "r708549",
+        "timestamp": "1759143556383",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "6.204",
+        "processing_time": "5.735"
+      },
+      "r650526": {
+        "id": "r650526",
+        "timestamp": "1759140565221",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "1.068",
+        "processing_time": "0.721"
+      },
+      "r605834": {
+        "id": "r605834",
+        "timestamp": "1759142725597",
+        "success": "true",
+        "load_time": "2.663",
+        "makespan": "5.004",
+        "processing_time": "4.626"
+      },
+      "r471613": {
+        "id": "r471613",
+        "timestamp": "1759142859326",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "5.883",
+        "processing_time": "5.520"
+      },
+      "r673006": {
+        "id": "r673006",
+        "timestamp": "1759143485333",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "6.216",
+        "processing_time": "5.740"
+      },
+      "r842756": {
+        "id": "r842756",
+        "timestamp": "1759140474145",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "12.711",
+        "processing_time": "12.316"
+      },
+      "r693930": {
+        "id": "r693930",
+        "timestamp": "1759143237319",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "1.854",
+        "processing_time": "1.435"
+      },
+      "r843054": {
+        "id": "r843054",
+        "timestamp": "1759142535728",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "2.645",
+        "processing_time": "2.345"
+      },
+      "r606354": {
+        "id": "r606354",
+        "timestamp": "1759143164271",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "22.995",
+        "processing_time": "22.500"
+      },
+      "r839170": {
+        "id": "r839170",
+        "timestamp": "1759143388257",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "0.726",
+        "processing_time": "0.337"
+      },
+      "r657029": {
+        "id": "r657029",
+        "timestamp": "1759143443317",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "2.805",
+        "processing_time": "2.411"
+      },
+      "r796539": {
+        "id": "r796539",
+        "timestamp": "1759141915043",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "26.852",
+        "processing_time": "25.634"
+      },
+      "r597718": {
+        "id": "r597718",
+        "timestamp": "1759141033189",
+        "success": "true",
+        "load_time": "6.799",
+        "makespan": "2.176",
+        "processing_time": "1.774"
+      },
+      "r606074": {
+        "id": "r606074",
+        "timestamp": "1759141289921",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "29.189",
+        "processing_time": "28.425"
+      },
+      "r589252": {
+        "id": "r589252",
+        "timestamp": "1759140936229",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "18.292",
+        "processing_time": "17.871"
+      },
+      "r512258": {
+        "id": "r512258",
+        "timestamp": "1759140552205",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "1.074",
+        "processing_time": "0.719"
+      },
+      "r804084": {
+        "id": "r804084",
+        "timestamp": "1759142325664",
+        "success": "true",
+        "load_time": "6.242",
+        "makespan": "52.991",
+        "processing_time": "51.260"
+      },
+      "r565508": {
+        "id": "r565508",
+        "timestamp": "1759143315085",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "2.798",
+        "processing_time": "2.402"
+      },
+      "r577561": {
+        "id": "r577561",
+        "timestamp": "1759142924390",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "5.390",
+        "processing_time": "4.994"
+      },
+      "r621898": {
+        "id": "r621898",
+        "timestamp": "1759142877343",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "4.223",
+        "processing_time": "3.895"
+      },
+      "r743441": {
+        "id": "r743441",
+        "timestamp": "1759143692669",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "6.179",
+        "processing_time": "5.707"
+      },
+      "r606912": {
+        "id": "r606912",
+        "timestamp": "1759141160855",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "20.816",
+        "processing_time": "19.763"
+      },
+      "r509459": {
+        "id": "r509459",
+        "timestamp": "1759143199287",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "11.624",
+        "processing_time": "11.139"
+      },
+      "r690256": {
+        "id": "r690256",
+        "timestamp": "1759143416292",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "0.737",
+        "processing_time": "0.328"
+      },
+      "r851405": {
+        "id": "r851405",
+        "timestamp": "1759143060204",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "22.938",
+        "processing_time": "22.464"
+      },
+      "r711341": {
+        "id": "r711341",
+        "timestamp": "1759140897086",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "0.862",
+        "processing_time": "0.521"
+      },
+      "r735473": {
+        "id": "r735473",
+        "timestamp": "1759143223303",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "1.905",
+        "processing_time": "1.437"
+      },
+      "r873438": {
+        "id": "r873438",
+        "timestamp": "1759141982082",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "63.152",
+        "processing_time": "62.187"
+      },
+      "r623282": {
+        "id": "r623282",
+        "timestamp": "1759142842313",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "5.350",
+        "processing_time": "5.002"
+      },
+      "r728181": {
+        "id": "r728181",
+        "timestamp": "1759143602417",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "14.735",
+        "processing_time": "14.316"
+      },
+      "r634737": {
+        "id": "r634737",
+        "timestamp": "1759143005167",
+        "success": "true",
+        "load_time": "3.695",
+        "makespan": "19.123",
+        "processing_time": "18.677"
+      },
+      "r719467": {
+        "id": "r719467",
+        "timestamp": "1759142500688",
+        "success": "true",
+        "load_time": "4.828",
+        "makespan": "5.683",
+        "processing_time": "5.384"
+      },
+      "r718776": {
+        "id": "r718776",
+        "timestamp": "1759142893362",
+        "success": "true",
+        "load_time": "1.587",
+        "makespan": "5.887",
+        "processing_time": "5.522"
+      },
+      "r779134": {
+        "id": "r779134",
+        "timestamp": "1759141052794",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "20.695",
+        "processing_time": "19.661"
+      },
+      "r744908": {
+        "id": "r744908",
+        "timestamp": "1759141566129",
+        "success": "true",
+        "load_time": "4.995",
+        "makespan": "33.533",
+        "processing_time": "32.238"
+      },
+      "r646563": {
+        "id": "r646563",
+        "timestamp": "1759140578235",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "5.709",
+        "processing_time": "5.317"
+      },
+      "r780009": {
+        "id": "r780009",
+        "timestamp": "1759143330099",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "3.438",
+        "processing_time": "3.086"
+      },
+      "r657172": {
+        "id": "r657172",
+        "timestamp": "1759140859052",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "4.605",
+        "processing_time": "4.234"
+      },
+      "r695374": {
+        "id": "r695374",
+        "timestamp": "1759143654549",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "12.847",
+        "processing_time": "12.418"
+      },
+      "r566846": {
+        "id": "r566846",
+        "timestamp": "1759141723956",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "37.935",
+        "processing_time": "36.974"
+      },
+      "r524698": {
+        "id": "r524698",
+        "timestamp": "1759142132149",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "26.838",
+        "processing_time": "25.587"
+      },
+      "r504503": {
+        "id": "r504503",
+        "timestamp": "1759141005160",
+        "success": "true",
+        "load_time": "6.799",
+        "makespan": "2.190",
+        "processing_time": "1.785"
+      },
+      "r613823": {
+        "id": "r613823",
+        "timestamp": "1759142759626",
+        "success": "true",
+        "load_time": "2.663",
+        "makespan": "4.995",
+        "processing_time": "4.614"
+      },
+      "r486634": {
+        "id": "r486634",
+        "timestamp": "1759143459302",
+        "success": "true",
+        "load_time": "0.868",
+        "makespan": "0.817",
+        "processing_time": "0.427"
+      },
+      "r832911": {
+        "id": "r832911",
+        "timestamp": "1759140722349",
+        "success": "true",
+        "load_time": "4.798",
+        "makespan": "12.786",
+        "processing_time": "12.343"
+      },
+      "r572979": {
+        "id": "r572979",
+        "timestamp": "1759141019174",
+        "success": "true",
+        "load_time": "6.799",
+        "makespan": "2.177",
+        "processing_time": "1.775"
+      },
+      "r764629": {
+        "id": "r764629",
+        "timestamp": "1759141855005",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "26.980",
+        "processing_time": "25.774"
+      },
+      "r771674": {
+        "id": "r771674",
+        "timestamp": "1759142742612",
+        "success": "true",
+        "load_time": "2.663",
+        "makespan": "4.992",
+        "processing_time": "4.614"
+      },
+      "r665344": {
+        "id": "r665344",
+        "timestamp": "1759140982260",
+        "success": "true",
+        "load_time": "7.328",
+        "makespan": "4.626",
+        "processing_time": "4.246"
+      },
+      "r724089": {
+        "id": "r724089",
+        "timestamp": "1759142584777",
+        "success": "true",
+        "load_time": "3.955",
+        "makespan": "8.004",
+        "processing_time": "7.617"
+      },
+      "r676623": {
+        "id": "r676623",
+        "timestamp": "1759141470018",
+        "success": "true",
+        "load_time": "5.507",
+        "makespan": "29.186",
+        "processing_time": "28.405"
+      },
+      "r509517": {
+        "id": "r509517",
+        "timestamp": "1759141671932",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "37.637",
+        "processing_time": "36.776"
+      },
+      "r865808": {
+        "id": "r865808",
+        "timestamp": "1759142060107",
+        "success": "true",
+        "load_time": "8.665",
+        "makespan": "4.647",
+        "processing_time": "3.355"
+      },
+      "r878793": {
+        "id": "r878793",
+        "timestamp": "1759143429301",
+        "success": "true",
+        "load_time": "0.551",
+        "makespan": "2.241",
+        "processing_time": "1.889"
+      }
+    }
+  }
+}
